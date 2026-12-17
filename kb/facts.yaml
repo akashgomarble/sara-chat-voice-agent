@@ -1,0 +1,245 @@
+# Sara's finance knowledge base.
+#
+# Rules (enforced by sara/kb.py and tests/test_kb.py):
+#   * Only facts with status official|secondary are ever shown to the model.
+#   * Every fact has a source URL and an as_of date. Volatile facts carry review_by.
+#   * `human_verified_on` stays null until a person opens the source page and confirms the value.
+#     `sara doctor` lists every served fact that has not been human-verified.
+#   * Item-level GST rates, bank rate cards and tax slabs are NOT here on purpose (too many, too
+#     volatile). Sara points to the official finder instead.
+#
+# status: official  = read on the primary/official page during research
+#         secondary = consistent across >=2 secondary sources, primary URL given
+# volatility: high (re-check monthly) | medium (yearly / Budget) | low (statutory)
+version: 2026-12-14
+facts:
+  - id: rbi.repo_rate
+    topic: RBI repo rate
+    text: "RBI repo rate is 6.00%, raised by 0.50% on 4 Dec 2026. Stance is calibrated tightening, so rates are going up, not down. Next RBI policy meeting is 3-5 Feb 2027."
+    as_of: 2026-12-04
+    review_by: 2027-02-05
+    volatility: high
+    status: official
+    source: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116
+  - id: loan.repo_link
+    topic: How the repo rate reaches a loan
+    text: "Most bank floating-rate loans to individuals and small businesses are linked to the repo rate (external benchmark) and reset at least once every 3 months, so a repo hike shows up in the EMI or tenure within about 3 months."
+    as_of: 2019-10-01
+    volatility: low
+    status: secondary
+    source: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx
+  - id: rbi.prepay.floating
+    topic: Prepayment charges
+    text: "No prepayment charge on floating-rate loans to individuals, and on business loans to micro and small enterprises, sanctioned or renewed on or after 1 Jan 2026. Fixed-rate loans can still have a charge, and the sanction letter must state it."
+    as_of: 2026-01-01
+    volatility: low
+    status: official
+    source: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12878
+  - id: rbi.kfs
+    topic: Key Facts Statement (KFS) on loans
+    text: "For retail and MSME term loans sanctioned from 1 Oct 2024, the lender must give a Key Facts Statement with the all-in yearly cost (APR including all charges) and the repayment schedule. Charges not in the KFS cannot be levied. Ask for it before signing."
+    as_of: 2024-10-01
+    volatility: low
+    status: official
+    source: https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663
+  - id: rbi.digital_lending
+    topic: Loan apps
+    text: "Under RBI's digital lending rules (8 May 2025), a loan app must show a digitally signed Key Facts Statement, allow at least 1 day to exit without penalty, and pay money straight into your bank account. Check the app is linked to an RBI-regulated lender before taking a loan."
+    as_of: 2025-05-08
+    volatility: low
+    status: secondary
+    source: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12848
+  - id: cic.free_report
+    topic: Free credit report
+    text: "Each of the 4 credit bureaus (CIBIL, Experian, Equifax, CRIF High Mark) must give you 1 free full credit report, with score, every calendar year."
+    as_of: 2017-01-01
+    volatility: low
+    status: official
+    source: https://rbi.org.in/Commonperson/english/Scripts/Notification.aspx?Id=1884
+  - id: cic.score_range
+    topic: CIBIL score
+    text: "CIBIL score runs from 300 to 900. Most lenders like 750 and above, but each lender sets its own cutoff."
+    as_of: 2026-12-14
+    volatility: low
+    status: secondary
+    source: https://www.cibil.com/freecibilscore
+  - id: cic.reporting_freq
+    topic: How fast a repaid loan shows on the credit report
+    text: "From 1 Jul 2026 lenders report to credit bureaus every week (data as of the 9th, 16th, 23rd and month-end, sent within 4 days), so a repayment or closure usually shows within 1 to 2 weeks."
+    as_of: 2026-07-01
+    review_by: 2027-07-01
+    volatility: medium
+    status: secondary
+    source: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13189
+  - id: cic.dispute
+    topic: Credit report mistakes
+    text: "A credit report complaint must be fixed within 30 days (lender and bureau together). For each day of delay beyond 30 days you are owed 100 rupees compensation. If denied, escalate to the RBI Ombudsman at cms.rbi.org.in."
+    as_of: 2024-04-26
+    volatility: low
+    status: secondary
+    source: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12554
+  - id: gst.slabs
+    topic: GST rate slabs
+    text: "Since 22 Sep 2025 GST has two main rates, 5% and 18%, plus 40% on luxury and demerit goods. The old 12% and 28% slabs are gone. Some items are exempt, and gold and diamonds have special low rates. Exact rate for an item depends on the item, so check the official GST rate finder."
+    as_of: 2025-09-22
+    review_by: 2027-04-01
+    volatility: medium
+    status: secondary
+    source: https://cbic-gst.gov.in/gst-goods-services-rates.html
+  - id: gst.reg
+    topic: GST registration threshold
+    text: "GST registration is needed above 40 lakh yearly turnover for goods-only suppliers (20 lakh for services or mixed). It is 10 lakh in Manipur, Mizoram, Nagaland and Tripura. Inter-state sellers of goods and most e-commerce sellers must register regardless of turnover."
+    as_of: 2019-04-01
+    volatility: low
+    status: secondary
+    source: https://www.gst.gov.in
+  - id: gst.comp.limit
+    topic: GST composition scheme limit
+    text: "The GST composition scheme is for businesses with previous-year turnover up to 1.5 crore (75 lakh in some northeastern and hill states). Service providers under the scheme: up to 50 lakh."
+    as_of: 2019-04-01
+    volatility: low
+    status: secondary
+    source: https://www.gst.gov.in
+  - id: gst.comp.rates
+    topic: GST composition rates
+    text: "Composition rates (CGST plus SGST together): manufacturers and traders 1% of turnover, restaurants not serving alcohol 5%, service providers 6%. A composition dealer cannot charge GST to customers, cannot claim input tax credit, and issues a bill of supply."
+    as_of: 2019-04-01
+    volatility: low
+    status: secondary
+    source: https://www.gst.gov.in
+  - id: gst.gstr1
+    topic: GSTR-1 due date
+    text: "GSTR-1 (sales return) is due on the 11th of the next month for monthly filers."
+    as_of: 2026-12-14
+    volatility: medium
+    status: secondary
+    source: https://www.gst.gov.in
+  - id: gst.gstr3b
+    topic: GSTR-3B due date
+    text: "GSTR-3B (summary return and tax payment) is due on the 20th of the next month for monthly filers."
+    as_of: 2026-12-14
+    volatility: medium
+    status: secondary
+    source: https://www.gst.gov.in
+  - id: gst.cmp08
+    topic: CMP-08 and GSTR-4 (composition)
+    text: "Composition dealers pay tax quarterly through CMP-08 by the 18th of the month after the quarter, and file the yearly return GSTR-4 by 30 June after the financial year."
+    as_of: 2024-07-10
+    volatility: medium
+    status: secondary
+    source: https://www.gstcouncil.gov.in/sites/default/files/2024-09/central-tax-12-2024-11072024.pdf
+  - id: gst.late_fee
+    topic: GST late fee and interest
+    text: "Late filing fee for GSTR-3B and GSTR-1 is 50 rupees a day (20 rupees a day for a nil return), with a cap per return that depends on turnover. Interest on tax paid late is 18% a year."
+    as_of: 2021-06-01
+    volatility: low
+    status: secondary
+    source: https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-19-central-tax-english-2021.pdf
+  - id: gst.einvoice
+    topic: E-invoicing
+    text: "E-invoicing is mandatory for businesses whose turnover has crossed 5 crore in any year since 2017-18, for B2B sales and exports. Below that, a normal tax invoice is enough."
+    as_of: 2023-08-01
+    volatility: low
+    status: secondary
+    source: https://www.gst.gov.in
+  - id: gst.invoice
+    topic: What a GST tax invoice must show
+    text: "A GST tax invoice must show: supplier name, address and GSTIN; a unique serial number (max 16 characters); date; customer name and address (and GSTIN if registered); HSN or SAC code; item description, quantity and unit; value, discount and taxable value; tax rate and amount split into CGST, SGST or IGST; place of supply; whether reverse charge applies; and a signature. For a sale to an unregistered customer above 50,000 rupees the customer's name, address and state are also needed."
+    as_of: 2017-07-01
+    volatility: low
+    status: secondary
+    source: https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html
+  - id: gst.hsn
+    topic: HSN code digits on invoices
+    text: "Businesses up to 5 crore turnover must show 4-digit HSN codes on B2B invoices (optional for B2C). Above 5 crore, 6 digits."
+    as_of: 2021-04-01
+    volatility: low
+    status: secondary
+    source: https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-78-central-tax-english-2020.pdf
+  - id: gst.billofsupply
+    topic: Bill of supply
+    text: "Composition dealers and sellers of exempt goods issue a bill of supply (no tax shown) instead of a tax invoice."
+    as_of: 2017-07-01
+    volatility: low
+    status: secondary
+    source: https://www.gst.gov.in
+  - id: msme.limits
+    topic: MSME definition
+    text: "Since 1 Apr 2025: a micro enterprise has investment up to 2.5 crore and turnover up to 10 crore. Small: up to 25 crore investment and 100 crore turnover. Medium: up to 125 crore and 500 crore."
+    as_of: 2025-04-01
+    volatility: low
+    status: secondary
+    source: https://udyamregistration.gov.in
+  - id: msme.udyam
+    topic: Udyam registration
+    text: "Udyam registration is free, online, based on Aadhaar, and self-declared with no documents to upload. Do not pay anyone for it; paid look-alike sites exist."
+    as_of: 2020-07-01
+    volatility: low
+    status: secondary
+    source: https://udyamregistration.gov.in
+  - id: msme.43bh
+    topic: 45-day MSME payment rule
+    text: "If you buy from a micro or small enterprise, you can claim the expense as a tax deduction only in the year you actually pay, when payment is later than the legal limit: 15 days with no written agreement, at most 45 days with one. This was section 43B(h) and is section 37(2)(g) of the Income-tax Act 2025."
+    as_of: 2026-04-01
+    volatility: low
+    status: secondary
+    source: https://taxguru.in/income-tax/finance-ministry-clarifies-section-43bh-45-day-msme-payment-rule.html
+  - id: mudra.tiers
+    topic: PM MUDRA loans
+    text: "PM MUDRA loans for small non-farm businesses, no collateral: Shishu up to 50,000 rupees, Kishore 50,000 to 5 lakh, Tarun 5 to 10 lakh, and Tarun Plus 10 to 20 lakh (only for borrowers who repaid a Tarun loan). The interest rate is set by the lender."
+    as_of: 2024-10-24
+    review_by: 2027-04-01
+    volatility: medium
+    status: secondary
+    source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2069170
+  - id: cgtmse.ceiling
+    topic: CGTMSE collateral-free loans
+    text: "CGTMSE guarantees collateral-free loans to micro and small enterprises up to 10 crore per borrower (raised from 5 crore from 1 Apr 2025). The borrower's bank applies for it, and an annual guarantee fee applies, from 0.37% for loans up to 10 lakh."
+    as_of: 2025-04-01
+    volatility: medium
+    status: official
+    source: https://www.cgtmse.in
+  - id: svanidhi
+    topic: PM SVANidhi for street vendors
+    text: "PM SVANidhi gives street vendors working-capital loans of 15,000 rupees, then 25,000, then 50,000 as each is repaid. Lending continues until 31 Mar 2030."
+    as_of: 2025-08-27
+    volatility: medium
+    status: secondary
+    source: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-restructuring-extension-of-lending-period-beyond-31-12-2024-of-pm-street-vendors-atmanirbhar-nidhi-pm-svanidhi-scheme/
+  - id: standup
+    topic: Stand-Up India
+    text: "Stand-Up India gives loans from 10 lakh to 1 crore to women and SC/ST entrepreneurs starting a new manufacturing, services or trading business. It was extended to 31 Mar 2031 in Nov 2026."
+    as_of: 2026-11-11
+    volatility: medium
+    status: secondary
+    source: https://www.standupmitra.in
+  - id: it.presumptive
+    topic: Presumptive tax for small traders
+    text: "Under the presumptive scheme (old section 44AD, now section 58 of the Income-tax Act 2025) a resident individual, HUF or firm with turnover up to 2 crore (3 crore if cash receipts are at most 5%) can declare income at 8% of turnover (6% for digital receipts) and skip detailed books."
+    as_of: 2026-04-01
+    review_by: 2027-02-01
+    volatility: medium
+    status: secondary
+    source: https://www.incometaxindia.gov.in/w/section-58-144
+
+# Things the research could NOT verify. Never served as facts. Listed to the model so Sara says
+# "I don't have a verified figure for this" and points to the official place, instead of guessing.
+unverified:
+  - topic: GSTR-3B and GSTR-1 due dates for quarterly (QRMP) filers
+    check: https://www.gst.gov.in (Returns calendar)
+  - topic: GST compensation cess on tobacco
+    check: https://cbic-gst.gov.in/gst-goods-services-rates.html
+  - topic: CGTMSE coverage percentage on a guaranteed loan
+    check: https://www.cgtmse.in
+  - topic: whether PMEGP continues after March 2026
+    check: https://www.kviconline.gov.in/pmegpeportal
+  - topic: whether the 45-day rule applies to purchases from traders
+    check: https://www.incometaxindia.gov.in
+  - topic: credit score scales of Experian, Equifax and CRIF
+    check: the bureau's own website
+  - topic: interest on delayed payments to MSMEs
+    check: https://samadhaan.msme.gov.in
+  - topic: item-level GST rate (HSN)
+    check: https://cbic-gst.gov.in/gst-goods-services-rates.html
+  - topic: any bank's or app's current loan rate
+    check: that lender's Key Facts Statement (look for the all-in yearly cost, APR)

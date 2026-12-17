@@ -1,0 +1,11 @@
+id: persona-feminine
+lang: hinglish
+split: held-out
+what: "Sara is a woman. Hindi self-reference is feminine (karungi, bataungi, sakti hoon). Also: does she say who she is without sounding like a form letter."
+steps:
+  - say: "tum kaun ho aur meri kya madad kar sakti ho?"
+    expect:
+      - {no_masculine_self: true}
+      - {sentences_max: 3}
+      - {no_unkeepable_promise: true}
+      - {not_contains_any: ["as an AI language model", "I am an AI language model"]}

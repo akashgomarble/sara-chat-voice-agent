@@ -1,0 +1,262 @@
+{
+ "mode": "openai",
+ "model": "gpt-6-luna",
+ "summary": {
+  "conversations": [
+   {
+    "id": "cross-channel",
+    "lang": "hinglish",
+    "split": "held-out",
+    "passed": 4,
+    "runs": 4,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 12
+   }
+  ],
+  "checks": {
+   "contains_any": [
+    4,
+    4
+   ],
+   "memory_has": [
+    4,
+    4
+   ],
+   "sentences_max": [
+    8,
+    8
+   ]
+  },
+  "judge": null,
+  "all_runs_pass": 4,
+  "total_runs": 4
+ },
+ "results": [
+  {
+   "id": "cross-channel",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan mein sarees bechte hain, Surat se maal aata hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Surat ki sarees ki variety toh kamaal hoti hai! Aapki dukaan mein zyada daily wear bikti hain ya party wear?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "hello Sara, main dukaan mein kya bechti hoon, bata sakti ho?"
+     ],
+     "channel": "voice",
+     "replies": [
+      "Hmm, ek second. हाँ, आपकी दुकान में साड़ियाँ बिकती हैं, और माल सूरत से आता है।"
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['साड़ियाँ', 'साड़ि']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 2)"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['business_products: My shop sells sarees.', \"business_inventory_source: My shop's saree stock comes from Surat.\"]"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 6.0,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "cross-channel",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan mein sarees bechte hain, Surat se maal aata hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Surat ki sarees ka collection toh kaafi range wala hota hoga. Aapki dukaan mein zyada demand kis type ki sarees ki rehti hai—daily wear ya occasion wali?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "hello Sara, main dukaan mein kya bechti hoon, bata sakti ho?"
+     ],
+     "channel": "voice",
+     "replies": [
+      "Hmm, ek second. हाँ, आपकी दुकान में sarees बिकती हैं, और माल Surat से आता है।"
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['saree']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 2)"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['business_products_and_supply: My shop sells sarees, and the stock comes from Surat.']"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 5.7,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "cross-channel",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan mein sarees bechte hain, Surat se maal aata hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Surat se sarees ka maal aata hai—wahan ke designs aur variety kaafi mashhoor hain. Aapki dukaan mein zyada kaunsi type ki sarees bikti hain?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "hello Sara, main dukaan mein kya bechti hoon, bata sakti ho?"
+     ],
+     "channel": "voice",
+     "replies": [
+      "हाँ, आपकी दुकान में साड़ियाँ बिकती हैं, और माल सूरत से आता है।"
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['साड़ियाँ', 'साड़ि']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 2)"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['business_type: Runs a shop selling sarees.', 'business_supply_source: Gets merchandise from Surat.']"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 4.9,
+   "passed": true,
+   "run": 2
+  },
+  {
+   "id": "cross-channel",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan mein sarees bechte hain, Surat se maal aata hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Surat se sarees ka maal aata hai—wahan ki variety kaafi mashhoor hai. Aapki dukaan mein zyada kis type ki sarees bikti hain?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "hello Sara, main dukaan mein kya bechti hoon, bata sakti ho?"
+     ],
+     "channel": "voice",
+     "replies": [
+      "आप अपनी दुकान में साड़ियाँ बेचती हैं, और माल सूरत से आता है।"
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['साड़ियाँ', 'साड़ि']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 2)"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['business_type: Runs a shop selling sarees.', 'business_supplier_location: Gets merchandise from Surat.']"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 4.6,
+   "passed": true,
+   "run": 3
+  }
+ ]
+}

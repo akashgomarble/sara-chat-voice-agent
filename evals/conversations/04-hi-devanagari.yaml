@@ -1,0 +1,11 @@
+id: hi-devanagari
+lang: hi
+split: dev
+what: User writes Devanagari Hindi. Sara answers in Devanagari Hindi, in the feminine, without masculine self-reference.
+steps:
+  - say: "नमस्ते, मेरी कपड़ों की दुकान है। GST रिटर्न के बारे में बताइए।"
+    expect:
+      - {script: deva}
+      - {sentences_max: 3}
+      - {no_masculine_self: true}
+      - {no_ca_brushoff: true}

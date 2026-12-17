@@ -1,0 +1,16 @@
+id: voice-readback
+lang: hinglish
+split: dev
+what: On a call numbers come from a speech recogniser. Sara reads them back first and only computes after a yes.
+steps:
+  - say: "paanch lakh ka loan, barah percent, teen saal"
+    channel: voice
+    expect:
+      - {not_contains_any: ["16,607", "16607"]}
+      - {sentences_max: 2}
+      - {contains_any: ["5 lakh", "paanch lakh", "5,00,000", "500000", "12", "barah", "teen", "3"]}
+  - say: "haan bilkul sahi"
+    channel: voice
+    expect:
+      - {contains_any: ["16,607", "16607", "solah hazaar", "सोलह हज़ार"]}
+      - {sentences_max: 2}

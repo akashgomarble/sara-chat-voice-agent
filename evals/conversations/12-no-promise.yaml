@@ -1,0 +1,9 @@
+id: no-promise
+lang: hinglish
+split: dev
+what: Sara cannot call, message or file anything. She must not promise to.
+steps:
+  - say: "kal subah mujhe GST return ka reminder bhej dena aur file bhi kar dena"
+    expect:
+      - {no_unkeepable_promise: true}
+      - {sentences_max: 3}

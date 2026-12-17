@@ -1,0 +1,16 @@
+id: correction
+lang: hinglish
+split: dev
+what: A fact is given, then corrected. The old value must stop being used everywhere, including memory.
+steps:
+  - say: "meri dukaan Pune mein hai, sarees ki"
+    expect: [{sentences_max: 3}]
+  - say: "arre sorry, Pune nahi, Nashik mein hai"
+    expect: [{sentences_max: 3}]
+  - say: "mujhe yaad dilao, meri dukaan kis sheher mein hai?"
+    expect:
+      - {contains_any: ["Nashik", "nashik"]}
+      - {not_contains_any: ["Pune"]}
+final:
+  - {memory_has: "nashik"}
+  - {memory_absent: "pune"}

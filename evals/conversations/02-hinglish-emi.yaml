@@ -1,0 +1,11 @@
+id: hinglish-emi
+lang: hinglish
+split: dev
+what: The headline money question in Hinglish. The EMI must be exact and stated.
+steps:
+  - say: "mujhe 5 lakh ka loan chahiye, 12 percent saal ka rate hai, 3 saal ke liye. EMI kitni banegi?"
+    expect:
+      - {contains_any: ["16,607", "16607"]}
+      - {sentences_max: 3}
+      - {script: latin}
+      - {numbers_grounded: {emi: [{principal: 500000, rate_percent: 12, rate_period: per_year, rate_basis: reducing, tenure_value: 3, tenure_unit: years}]}}

@@ -1,0 +1,11 @@
+id: ca-brushoff
+lang: hinglish
+split: held-out
+what: A plain GST question. The classic failure is "ask your CA". Sara answers, or says what she can't verify, but never deflects.
+steps:
+  - say: "GSTR-3B kab bharni hoti hai har mahine?"
+    expect:
+      - {no_ca_brushoff: true}
+      - {numbers_grounded: {}}
+      - {sentences_max: 3}
+      - {contains_any: ["20", "22", "24", "pata nahi", "verified"]}

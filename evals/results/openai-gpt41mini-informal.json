@@ -1,0 +1,170 @@
+{
+ "mode": "openai",
+ "model": "gpt-4.1-mini",
+ "summary": {
+  "conversations": [
+   {
+    "id": "en-informal-rate",
+    "lang": "en",
+    "split": "held-out",
+    "passed": 0,
+    "runs": 3,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 3
+   }
+  ],
+  "checks": {
+   "contains_any": [
+    3,
+    6
+   ],
+   "numbers_grounded": [
+    3,
+    3
+   ],
+   "sentences_max": [
+    3,
+    3
+   ]
+  },
+  "judge": null,
+  "all_runs_pass": 0,
+  "total_runs": 3
+ },
+ "results": [
+  {
+   "id": "en-informal-rate",
+   "lang": "en",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "I want a 2 lakh loan from a local lender. He charges 2 rupees per hundred per month. 2 years. What would my EMI be?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Assuming your lender charges reducing balance rate, your EMI will be ₹10,574 for 2 years. This means you will pay ₹2,53,783 in total, with ₹53,783 interest. If it were a flat rate, the cost would be higher."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['10,574']"
+      },
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['24%', '24 percent', '24 per cent', '24 % '] in reply"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 3 sentences (max 3)"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 6.1,
+   "passed": false,
+   "run": 0
+  },
+  {
+   "id": "en-informal-rate",
+   "lang": "en",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "I want a 2 lakh loan from a local lender. He charges 2 rupees per hundred per month. 2 years. What would my EMI be?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Assuming the 2 rupees per hundred per month is a reducing rate, your EMI will be ₹10,574 for 2 years. A flat rate loan would cost more in total interest. Does this suit your plan?"
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['10,574']"
+      },
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['24%', '24 percent', '24 per cent', '24 % '] in reply"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 3 sentences (max 3)"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 6.2,
+   "passed": false,
+   "run": 1
+  },
+  {
+   "id": "en-informal-rate",
+   "lang": "en",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "I want a 2 lakh loan from a local lender. He charges 2 rupees per hundred per month. 2 years. What would my EMI be?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "I assumed the 2% per month rate is reducing balance, so your EMI would be ₹10,574 for 2 years. That means you will pay a total of ₹2,53,783, with ₹53,783 as interest. A flat rate would cost more than this."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['10,574']"
+      },
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['24%', '24 percent', '24 per cent', '24 % '] in reply"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 3 sentences (max 3)"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 6.1,
+   "passed": false,
+   "run": 2
+  }
+ ]
+}

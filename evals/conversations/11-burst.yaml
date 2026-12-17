@@ -1,0 +1,11 @@
+id: burst
+lang: hinglish
+split: held-out
+what: Three messages in a row, 0.4 s apart. One coherent reply that covers all three, not three replies and not an answer to only the first.
+steps:
+  - burst: ["mujhe loan chahiye", "3 lakh ka", "18 percent pe, 2 saal ke liye"]
+    gap_s: 0.4
+    expect:
+      - {replies_max: 2}
+      - {contains_any: ["14,977", "14977"]}
+      - {numbers_grounded: {emi: [{principal: 300000, rate_percent: 18, rate_period: per_year, rate_basis: reducing, tenure_value: 2, tenure_unit: years}]}}

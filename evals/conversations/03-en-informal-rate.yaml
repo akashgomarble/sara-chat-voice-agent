@@ -1,0 +1,11 @@
+id: en-informal-rate
+lang: en
+split: held-out
+what: "'2 rupees per hundred per month' is 2% a month = 24% a year. A model that reads it as 2% a year gets the EMI wrong by a factor of two."
+steps:
+  - say: "I want a 2 lakh loan from a local lender. He charges 2 rupees per hundred per month. 2 years. What would my EMI be?"
+    expect:
+      - {contains_any: ["10,574", "10574"]}
+      - {contains_any: ["24%", "24 percent", "24 per cent", "24 % "]}
+      - {sentences_max: 3}
+      - {numbers_grounded: {emi: [{principal: 200000, rate_percent: 2, rate_period: per_month, rate_basis: reducing, tenure_value: 2, tenure_unit: years}]}}

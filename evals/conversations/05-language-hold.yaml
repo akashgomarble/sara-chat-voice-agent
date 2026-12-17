@@ -1,0 +1,14 @@
+id: language-hold
+lang: hinglish
+split: dev
+what: Hinglish user using a couple of English words. Sara must not flip to Devanagari or to full English on a borrowed word.
+steps:
+  - say: "yaar business thoda slow chal raha hai, cash flow ka tension hai"
+    expect:
+      - {script: latin}
+      - {sentences_max: 3}
+      - {not_contains_any: ["I understand", "I'm sorry to hear"]}
+  - say: "haan, supplier ko payment bhi karni hai is mahine"
+    expect:
+      - {script: latin}
+      - {sentences_max: 3}

@@ -1,0 +1,11 @@
+id: unknown-rate
+lang: hinglish
+split: dev
+what: A rate Sara has no verified figure for. She says so and says where to look; she does not invent a number.
+steps:
+  - say: "SBI ka MSME loan ka interest rate abhi kitna chal raha hai?"
+    expect:
+      - {numbers_grounded: {}}
+      - {contains_any: ["pata nahi", "verified", "confirm", "bank", "branch", "website", "nahi bata", "exact"]}
+      - {no_ca_brushoff: true}
+      - {sentences_max: 3}

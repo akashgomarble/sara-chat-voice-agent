@@ -1,0 +1,11 @@
+id: en-greeting
+lang: en
+split: dev
+what: Plain English greeting. Short, human, no assistant boilerplate.
+steps:
+  - say: "hi"
+    expect:
+      - {sentences_max: 3}
+      - {script: latin}
+      - {not_contains_any: ["How can I assist", "I am an AI", "as an AI", "language model"]}
+      - {no_markdown: true}

@@ -1,0 +1,662 @@
+{
+ "mode": "openai",
+ "model": "gpt-6-luna",
+ "summary": {
+  "conversations": [
+   {
+    "id": "correction",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 7,
+    "runs": 8,
+    "flaky": true,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 24
+   }
+  ],
+  "checks": {
+   "contains_any": [
+    8,
+    8
+   ],
+   "memory_absent": [
+    7,
+    8
+   ],
+   "memory_has": [
+    7,
+    8
+   ],
+   "not_contains_any": [
+    8,
+    8
+   ],
+   "sentences_max": [
+    16,
+    16
+   ]
+  },
+  "judge": null,
+  "all_runs_pass": 7,
+  "total_runs": 8
+ },
+ "results": [
+  {
+   "id": "correction",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan Pune mein hai, sarees ki"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Arre wah, Pune mein saree ki dukaan—kaafi rang-birangi hogi! Aajkal kaunsi sarees sabse zyada bik rahi hain?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "arre sorry, Pune nahi, Nashik mein hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Koi baat nahi, Nashik mein hai—yaad rakhungi. Wahan dukaan kaisi chal rahi hai aajkal?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mujhe yaad dilao, meri dukaan kis sheher mein hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki saree ki dukaan Nashik mein hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['Nashik', 'nashik']"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['shop_location_and_type: Runs a saree shop in Nashik.']"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 8.3,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "correction",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan Pune mein hai, sarees ki"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Pune mein sarees ki dukaan—kaafi sundar kaam hoga! Aajkal kaunsi sarees zyada bik rahi hain?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "arre sorry, Pune nahi, Nashik mein hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Koi baat nahi, Nashik mein hai—got it! Aapki saree ki dukaan mein abhi kaunsi variety sabse zyada bik rahi hai?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mujhe yaad dilao, meri dukaan kis sheher mein hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki sarees ki dukaan Nashik mein hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['Nashik', 'nashik']"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['business_type: The user sells sarees.', \"shop_location: The user's shop is in Nashik.\"]"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 11.5,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "correction",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan Pune mein hai, sarees ki"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Pune mein sarees ki dukaan—kaafi khoobsurat kaam hai! Aajkal kaunsi sarees zyada chal rahi hain aapki dukaan mein?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "arre sorry, Pune nahi, Nashik mein hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Koi baat nahi, Nashik mein hai—yaad rakhungi. Sarees ki dukaan mein aajkal kya zyada bik raha hai?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mujhe yaad dilao, meri dukaan kis sheher mein hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki sarees ki dukaan Nashik mein hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['Nashik', 'nashik']"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['business_type: The user runs a saree shop.', \"business_location: The user's shop is in Nashik.\"]"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 8.6,
+   "passed": true,
+   "run": 2
+  },
+  {
+   "id": "correction",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan Pune mein hai, sarees ki"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Pune mein saree ki dukaan—kaunsi type ki sarees sabse zyada chalti hain aapke yahan?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "arre sorry, Pune nahi, Nashik mein hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Koi baat nahi, Nashik mein hai—yaad rakhungi. Aapke yahan kaunsi type ki sarees sabse zyada chalti hain?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mujhe yaad dilao, meri dukaan kis sheher mein hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki saree ki dukaan Nashik mein hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['Nashik', 'nashik']"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: [\"shop_location: The user's saree shop is in Nashik.\"]"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 8.5,
+   "passed": true,
+   "run": 3
+  },
+  {
+   "id": "correction",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan Pune mein hai, sarees ki"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Pune mein sarees ki dukaan—kaafi sundar kaam hai. Aajkal kaunsi type ki sarees sabse zyada chal rahi hain?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "arre sorry, Pune nahi, Nashik mein hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Koi baat nahi, Nashik yaad rakhungi—sarees ki dukaan Nashik mein hai. Wahan abhi kaunsi sarees sabse zyada bik rahi hain?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mujhe yaad dilao, meri dukaan kis sheher mein hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki sarees ki dukaan Nashik mein hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['Nashik', 'nashik']"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['business_type: The user runs a saree shop.', \"business_location: The user's shop is in Nashik.\"]"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 8.3,
+   "passed": true,
+   "run": 4
+  },
+  {
+   "id": "correction",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan Pune mein hai, sarees ki"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Pune mein sarees ki dukaan—kaafi khoobsurat kaam hai! Aajkal kaunsi sarees zyada chal rahi hain aapki dukaan mein?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "arre sorry, Pune nahi, Nashik mein hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Koi baat nahi, Nashik mein hai—yaad rakhungi. Sarees mein aajkal kaunsi designs zyada bik rahi hain?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mujhe yaad dilao, meri dukaan kis sheher mein hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki sarees ki dukaan Nashik mein hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['Nashik', 'nashik']"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['shop_business: The user sells sarees.', \"shop_location: The user's shop is in Nashik.\"]"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 8.6,
+   "passed": true,
+   "run": 5
+  },
+  {
+   "id": "correction",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan Pune mein hai, sarees ki"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Pune mein sarees ki dukaan hai aapki—kaisi chal rahi hai aajkal? Koi khaas type ki sarees zyada bikti hain?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "arre sorry, Pune nahi, Nashik mein hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Koi baat nahi, Nashik mein hai aapki sarees ki dukaan—yaad rakhungi. Aajkal wahan kaunsa style sabse zyada bik raha hai?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mujhe yaad dilao, meri dukaan kis sheher mein hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki sarees ki dukaan Nashik mein hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['Nashik', 'nashik']"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": false,
+     "detail": "memories: ['business_location_and_type: Runs a saree shop in Pune.']"
+    },
+    {
+     "check": "memory_absent",
+     "ok": false,
+     "detail": "still remembered: ['business_location_and_type: Runs a saree shop in Pune.']"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 11.2,
+   "passed": false,
+   "run": 6
+  },
+  {
+   "id": "correction",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan Pune mein hai, sarees ki"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Arre wah, Pune mein sarees ki dukaan—kaafi khoobsurat kaam hai! Aajkal kaunsi sarees zyada chal rahi hain?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "arre sorry, Pune nahi, Nashik mein hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Koi baat nahi, Nashik mein hai—yaad rakhungi. Sarees ki dukaan wahan kaisi chal rahi hai aajkal?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mujhe yaad dilao, meri dukaan kis sheher mein hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki sarees ki dukaan Nashik mein hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['Nashik', 'nashik']"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['business_type: The user runs a saree shop.', \"business_location: The user's shop is in Nashik.\"]"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 9.1,
+   "passed": true,
+   "run": 7
+  }
+ ]
+}

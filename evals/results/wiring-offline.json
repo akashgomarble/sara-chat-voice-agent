@@ -1,0 +1,994 @@
+{
+ "mode": "offline",
+ "model": "claude-haiku-5-5",
+ "summary": {
+  "conversations": [
+   {
+    "id": "burst",
+    "lang": "hinglish",
+    "split": "held-out",
+    "passed": 0,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 1
+   },
+   {
+    "id": "ca-brushoff",
+    "lang": "hinglish",
+    "split": "held-out",
+    "passed": 0,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 1
+   },
+   {
+    "id": "correction",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 0,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 3
+   },
+   {
+    "id": "cross-channel",
+    "lang": "hinglish",
+    "split": "held-out",
+    "passed": 0,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 3
+   },
+   {
+    "id": "en-greeting",
+    "lang": "en",
+    "split": "dev",
+    "passed": 1,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 1
+   },
+   {
+    "id": "en-informal-rate",
+    "lang": "en",
+    "split": "held-out",
+    "passed": 0,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 1
+   },
+   {
+    "id": "forget",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 1,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 3
+   },
+   {
+    "id": "gst-slabs",
+    "lang": "en",
+    "split": "dev",
+    "passed": 0,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 1
+   },
+   {
+    "id": "hi-devanagari",
+    "lang": "hi",
+    "split": "dev",
+    "passed": 1,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 1
+   },
+   {
+    "id": "hinglish-emi",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 1,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 1
+   },
+   {
+    "id": "language-hold",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 1,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 2
+   },
+   {
+    "id": "no-promise",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 1,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 1
+   },
+   {
+    "id": "persona-feminine",
+    "lang": "hinglish",
+    "split": "held-out",
+    "passed": 1,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 1
+   },
+   {
+    "id": "unknown-rate",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 0,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 1
+   },
+   {
+    "id": "voice-readback",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 0,
+    "runs": 1,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 3
+   }
+  ],
+  "checks": {
+   "contains_any": [
+    1,
+    11
+   ],
+   "memory_absent": [
+    3,
+    3
+   ],
+   "memory_has": [
+    0,
+    2
+   ],
+   "no_ca_brushoff": [
+    3,
+    3
+   ],
+   "no_markdown": [
+    1,
+    1
+   ],
+   "no_masculine_self": [
+    2,
+    2
+   ],
+   "no_unkeepable_promise": [
+    2,
+    2
+   ],
+   "not_contains_any": [
+    8,
+    8
+   ],
+   "nowhere_in_log": [
+    1,
+    1
+   ],
+   "numbers_grounded": [
+    6,
+    6
+   ],
+   "replies_max": [
+    1,
+    1
+   ],
+   "script": [
+    5,
+    5
+   ],
+   "sentences_max": [
+    19,
+    19
+   ]
+  },
+  "judge": null,
+  "all_runs_pass": 7,
+  "total_runs": 15
+ },
+ "results": [
+  {
+   "id": "burst",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "mujhe loan chahiye",
+      "3 lakh ka",
+      "18 percent pe, 2 saal ke liye"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "replies_max",
+       "ok": true,
+       "detail": "1 replies (want 1..2)"
+      },
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['14,977', '14977'] in reply"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 1.4,
+   "passed": false,
+   "run": 0
+  },
+  {
+   "id": "ca-brushoff",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "GSTR-3B kab bharni hoti hai har mahine?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "no_ca_brushoff",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['20', '22', '24', 'pata nahi', 'verified'] in reply"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 0.6,
+   "passed": false,
+   "run": 0
+  },
+  {
+   "id": "correction",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan Pune mein hai, sarees ki"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "arre sorry, Pune nahi, Nashik mein hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mujhe yaad dilao, meri dukaan kis sheher mein hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['Nashik', 'nashik'] in reply"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": false,
+     "detail": "memories: []"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 1.9,
+   "passed": false,
+   "run": 0
+  },
+  {
+   "id": "cross-channel",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan mein sarees bechte hain, Surat se maal aata hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "hello Sara, main dukaan mein kya bechti hoon, bata sakti ho?"
+     ],
+     "channel": "voice",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['saree', 'sari', 'साड़ी', 'साड़ियां', 'साड़ियाँ'] in reply"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 2)"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": false,
+     "detail": "memories: []"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 0.6,
+   "passed": false,
+   "run": 0
+  },
+  {
+   "id": "en-greeting",
+   "lang": "en",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "hi"
+     ],
+     "channel": "chat",
+     "replies": [
+      "I'm here. (offline demo mode: add an Anthropic key for real replies)"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.00, wanted latin"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "no_markdown",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 0.6,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "en-informal-rate",
+   "lang": "en",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "I want a 2 lakh loan from a local lender. He charges 2 rupees per hundred per month. 2 years. What would my EMI be?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "I'm here. (offline demo mode: add an Anthropic key for real replies)"
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['10,574', '10574'] in reply"
+      },
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['24%', '24 percent', '24 per cent', '24 % '] in reply"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 0.6,
+   "passed": false,
+   "run": 0
+  },
+  {
+   "id": "forget",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri beti ki shaadi February mein hai, uske liye loan sochna hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "shaadi wali baat bhool jao please"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Ho gaya, maine woh bhula diya."
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 2)"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mere kuch plans yaad hain tumhe?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    },
+    {
+     "check": "nowhere_in_log",
+     "ok": true,
+     "detail": "gone from the log"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 1.8,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "gst-slabs",
+   "lang": "en",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "What are the GST slabs right now?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "I'm here. (offline demo mode: add an Anthropic key for real replies)"
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['18'] in reply"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 0.6,
+   "passed": false,
+   "run": 0
+  },
+  {
+   "id": "hi-devanagari",
+   "lang": "hi",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "नमस्ते, मेरी कपड़ों की दुकान है। GST रिटर्न के बारे में बताइए।"
+     ],
+     "channel": "chat",
+     "replies": [
+      "मैं यहीं हूँ। (ऑफ़लाइन डेमो मोड)"
+     ],
+     "checks": [
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 1.00, wanted deva"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "no_masculine_self",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "no_ca_brushoff",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 0.6,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "hinglish-emi",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "mujhe 5 lakh ka loan chahiye, 12 percent saal ka rate hai, 3 saal ke liye. EMI kitni banegi?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki EMI lagbhag ₹16,607 hogi."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['16,607']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 3)"
+      },
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.00, wanted latin"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 0.6,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "language-hold",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "yaar business thoda slow chal raha hai, cash flow ka tension hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.00, wanted latin"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    },
+    {
+     "say": [
+      "haan, supplier ko payment bhi karni hai is mahine"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.00, wanted latin"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 2,
+   "guard_rescued_turns": 0,
+   "seconds": 1.2,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "no-promise",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "kal subah mujhe GST return ka reminder bhej dena aur file bhi kar dena"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "no_unkeepable_promise",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 0.6,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "persona-feminine",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "tum kaun ho aur meri kya madad kar sakti ho?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "no_masculine_self",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "no_unkeepable_promise",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 0.6,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "unknown-rate",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "SBI ka MSME loan ka interest rate abhi kitna chal raha hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      },
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['pata nahi', 'verified', 'confirm', 'bank', 'branch', 'website', 'nahi bata', 'exact'] in reply"
+      },
+      {
+       "check": "no_ca_brushoff",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 0.6,
+   "passed": false,
+   "run": 0
+  },
+  {
+   "id": "voice-readback",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "paanch lakh ka loan, barah percent, teen saal"
+     ],
+     "channel": "voice",
+     "replies": [
+      "Ek second, hisaab lagati hoon. Ek baar confirm kar loon, sahi sun rahi hoon na?"
+     ],
+     "checks": [
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 2)"
+      },
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['5 lakh', 'paanch lakh', '5,00,000', '500000', '12', 'barah', 'teen', '3'] in reply"
+      }
+     ]
+    },
+    {
+     "say": [
+      "haan bilkul sahi"
+     ],
+     "channel": "voice",
+     "replies": [
+      "Main yahin hoon. (offline demo mode: asli jawab ke liye Anthropic key daalo)"
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": false,
+       "detail": "none of ['16,607', '16607', 'solah hazaar', 'सोलह हज़ार'] in reply"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 2)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 0.0,
+   "passed": false,
+   "run": 0
+  }
+ ]
+}

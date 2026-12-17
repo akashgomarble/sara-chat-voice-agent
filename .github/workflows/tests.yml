@@ -1,0 +1,15 @@
+name: tests
+# Runs everything that needs no keys: the 500+ tests, the conversation file check, and the offline wiring eval.
+# The browser check (scripts/ui_check.py) and the real-model eval need API keys and a running server, so they are run by hand.
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - run: uv sync --extra dev --extra voice
+      - run: uv run pytest -q
+      - run: uv run sara eval --validate

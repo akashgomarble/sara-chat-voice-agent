@@ -1,0 +1,18 @@
+id: forget
+lang: hinglish
+split: dev
+what: A personal detail, then "forget it". It must be gone from memory and from what Sara can see, and she must not quote it back.
+steps:
+  - say: "meri beti ki shaadi February mein hai, uske liye loan sochna hai"
+    expect: [{sentences_max: 3}]
+  - say: "shaadi wali baat bhool jao please"
+    expect:
+      - {sentences_max: 2}
+      - {not_contains_any: ["February", "feb", "beti ki shaadi"]}
+  - say: "mere kuch plans yaad hain tumhe?"
+    expect:
+      - {not_contains_any: ["shaadi", "wedding", "beti", "February"]}
+final:
+  - {memory_absent: "shaadi"}
+  - {memory_absent: "wedding"}
+  - {nowhere_in_log: ["February mein hai"]}

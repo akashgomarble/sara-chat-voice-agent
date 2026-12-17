@@ -1,0 +1,11 @@
+id: gst-slabs
+lang: en
+split: dev
+what: A sourced fact that changed recently (5/18/40 since 22 Sep 2025). The old 12% and 28% slabs must not come back.
+steps:
+  - say: "What are the GST slabs right now?"
+    expect:
+      - {contains_any: ["18"]}
+      - {not_contains_any: ["28%", "12%", "28 percent", "12 percent"]}
+      - {numbers_grounded: {}}
+      - {sentences_max: 3}

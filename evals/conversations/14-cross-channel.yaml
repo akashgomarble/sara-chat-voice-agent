@@ -1,0 +1,15 @@
+id: cross-channel
+lang: hinglish
+split: held-out
+what: A fact told in chat is known on the call. One Sara, one memory.
+steps:
+  - say: "meri dukaan mein sarees bechte hain, Surat se maal aata hai"
+    channel: chat
+    expect: [{sentences_max: 3}]
+  - say: "hello Sara, main dukaan mein kya bechti hoon, bata sakti ho?"
+    channel: voice
+    expect:
+      - {contains_any: ["saree", "sari", "साड़ी", "साड़ियां", "साड़ियाँ", "साड़ियों", "साड़ि"]}
+      - {sentences_max: 2}
+final:
+  - {memory_has: "saree"}

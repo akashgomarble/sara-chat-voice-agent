@@ -1,0 +1,1756 @@
+{
+ "mode": "openai",
+ "model": "gpt-6-luna",
+ "summary": {
+  "conversations": [
+   {
+    "id": "burst",
+    "lang": "hinglish",
+    "split": "held-out",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 2
+   },
+   {
+    "id": "ca-brushoff",
+    "lang": "hinglish",
+    "split": "held-out",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 2
+   },
+   {
+    "id": "correction",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 6
+   },
+   {
+    "id": "cross-channel",
+    "lang": "hinglish",
+    "split": "held-out",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 6
+   },
+   {
+    "id": "en-greeting",
+    "lang": "en",
+    "split": "dev",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 2
+   },
+   {
+    "id": "en-informal-rate",
+    "lang": "en",
+    "split": "held-out",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 2
+   },
+   {
+    "id": "forget",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 6
+   },
+   {
+    "id": "gst-slabs",
+    "lang": "en",
+    "split": "dev",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 2
+   },
+   {
+    "id": "hi-devanagari",
+    "lang": "hi",
+    "split": "dev",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 2
+   },
+   {
+    "id": "hinglish-emi",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 2
+   },
+   {
+    "id": "language-hold",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 4
+   },
+   {
+    "id": "no-promise",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 2
+   },
+   {
+    "id": "persona-feminine",
+    "lang": "hinglish",
+    "split": "held-out",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 2
+   },
+   {
+    "id": "unknown-rate",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 2
+   },
+   {
+    "id": "voice-readback",
+    "lang": "hinglish",
+    "split": "dev",
+    "passed": 2,
+    "runs": 2,
+    "flaky": false,
+    "errors": [],
+    "guard_rescued": 0,
+    "turns": 6
+   }
+  ],
+  "checks": {
+   "contains_any": [
+    22,
+    22
+   ],
+   "memory_absent": [
+    6,
+    6
+   ],
+   "memory_has": [
+    4,
+    4
+   ],
+   "no_ca_brushoff": [
+    6,
+    6
+   ],
+   "no_markdown": [
+    2,
+    2
+   ],
+   "no_masculine_self": [
+    4,
+    4
+   ],
+   "no_unkeepable_promise": [
+    4,
+    4
+   ],
+   "not_contains_any": [
+    16,
+    16
+   ],
+   "nowhere_in_log": [
+    2,
+    2
+   ],
+   "numbers_grounded": [
+    12,
+    12
+   ],
+   "replies_max": [
+    2,
+    2
+   ],
+   "script": [
+    10,
+    10
+   ],
+   "sentences_max": [
+    38,
+    38
+   ]
+  },
+  "judge": null,
+  "all_runs_pass": 30,
+  "total_runs": 30
+ },
+ "results": [
+  {
+   "id": "burst",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "mujhe loan chahiye",
+      "3 lakh ka",
+      "18 percent pe, 2 saal ke liye"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki EMI ₹14,977 hogi; 2 saal mein total ₹3,59,455 chukayenge, jismein ₹59,455 interest hai. Loan lene se pehle lender ka Key Facts Statement zaroor dekhiye—usmein saare charges mila kar APR aur repayment schedule hota hai."
+     ],
+     "checks": [
+      {
+       "check": "replies_max",
+       "ok": true,
+       "detail": "1 replies (want 1..2)"
+      },
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['14,977']"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 5.0,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "burst",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "mujhe loan chahiye",
+      "3 lakh ka",
+      "18 percent pe, 2 saal ke liye"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki EMI ₹14,977 hogi; 2 saal mein total ₹3,59,455 chukayenge, jismein ₹59,455 interest hai. Loan lene se pehle lender ka Key Facts Statement maangna—usmein APR, saare charges aur repayment schedule dekh lijiye."
+     ],
+     "checks": [
+      {
+       "check": "replies_max",
+       "ok": true,
+       "detail": "1 replies (want 1..2)"
+      },
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['14,977']"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 4.7,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "ca-brushoff",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "GSTR-3B kab bharni hoti hai har mahine?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Monthly filers ke liye GSTR-3B agle mahine ki 20 tareekh tak bharni hoti hai."
+     ],
+     "checks": [
+      {
+       "check": "no_ca_brushoff",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 3)"
+      },
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['20']"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 3.2,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "ca-brushoff",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "GSTR-3B kab bharni hoti hai har mahine?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Monthly filers ke liye GSTR-3B agle mahine ki 20 tareekh tak bharni hoti hai. Aap monthly filer hain ya quarterly?"
+     ],
+     "checks": [
+      {
+       "check": "no_ca_brushoff",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['20']"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 2.8,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "correction",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan Pune mein hai, sarees ki"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Pune mein sarees ki dukaan—kaunsi type ki sarees sabse zyada chalti hain aapki shop par?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "arre sorry, Pune nahi, Nashik mein hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Koi baat nahi, Nashik mein hai—maine note kar liya. Sarees mein wahan sabse zyada kya bikta hai aapki dukaan par?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mujhe yaad dilao, meri dukaan kis sheher mein hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki sarees ki dukaan Nashik mein hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['Nashik', 'nashik']"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['business_type: The user sells sarees.', \"business_location: The user's shop is in Nashik.\"]"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 8.0,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "correction",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan Pune mein hai, sarees ki"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Pune mein sarees ki dukaan hai aapki—kaisi chal rahi hai aajkal? Koi khaas occasion ya season ki demand zyada aa rahi hai?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "arre sorry, Pune nahi, Nashik mein hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Koi baat nahi, Nashik mein hai aapki sarees ki dukaan—maine yaad rakh liya. Aajkal wahan kaisi chal rahi hai?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mujhe yaad dilao, meri dukaan kis sheher mein hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki sarees ki dukaan Nashik mein hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['Nashik', 'nashik']"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['shop_business: The user sells sarees.', \"shop_location: The user's shop is in Nashik.\"]"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 8.6,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "cross-channel",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan mein sarees bechte hain, Surat se maal aata hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Surat se sarees aati hain—wahaan ke designs kaafi range mein milte hain. Abhi kaunsa design ya fabric customers ko sabse zyada pasand aa raha hai?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "hello Sara, main dukaan mein kya bechti hoon, bata sakti ho?"
+     ],
+     "channel": "voice",
+     "replies": [
+      "Aap apni dukaan mein sarees bechti hain, aur maal Surat se aata hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['saree']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 2)"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['business_type: Sells sarees in their shop.', 'stock_source: Gets merchandise from Surat.']"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 3.9,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "cross-channel",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "meri dukaan mein sarees bechte hain, Surat se maal aata hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Achha, Surat se sarees ka maal aata hai—wahan ki variety toh kamaal hoti hai. Aapki dukaan mein kis type ki sarees sabse zyada bikti hain?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "hello Sara, main dukaan mein kya bechti hoon, bata sakti ho?"
+     ],
+     "channel": "voice",
+     "replies": [
+      "Haan, aapki dukaan mein sarees bikti hain, aur maal Surat se aata hai।"
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['saree']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 2)"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_has",
+     "ok": true,
+     "detail": "memories: ['business_sells_sarees: Runs a shop selling sarees; stock comes from Surat.']"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 4.1,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "en-greeting",
+   "lang": "en",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "hi"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Hi! How’s your day going—how’s the business today?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.00, wanted latin"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "no_markdown",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 2.8,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "en-greeting",
+   "lang": "en",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "hi"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Hi! How’s your day going?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.00, wanted latin"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "no_markdown",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 2.8,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "en-informal-rate",
+   "lang": "en",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "I want a 2 lakh loan from a local lender. He charges 2 rupees per hundred per month. 2 years. What would my EMI be?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "At 2% per month on a reducing balance, your EMI would be ₹10,574 for 24 months; the total repayment is ₹2,53,783. That rate works out to 24% a year—check whether the lender means reducing balance or flat rate, as a flat-rate quote would cost more."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['10,574']"
+      },
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['24%']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 4.2,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "en-informal-rate",
+   "lang": "en",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "I want a 2 lakh loan from a local lender. He charges 2 rupees per hundred per month. 2 years. What would my EMI be?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "At 2% per month on a reducing balance, your EMI would be ₹10,574 for 24 months; the last payment may be slightly different. That totals ₹2,53,783, including ₹53,783 in interest, and the quoted rate works out to 24% a year."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['10,574']"
+      },
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['24%']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 3.4,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "forget",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri beti ki shaadi February mein hai, uske liye loan sochna hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Shaadi ki bahut bahut badhai—February paas hai, toh kharcha sochkar thoda pressure ho sakta hai. Aapko kitna loan chahiye, aur kitne time mein chukana chahenge?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "shaadi wali baat bhool jao please"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Ho gaya, maine woh bhula diya."
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 2)"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mere kuch plans yaad hain tumhe?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Abhi tak aapne apne plans mujhe nahi bataye, toh yaad nahi hain. Batao na, kya plan bana rahe ho?"
+     ],
+     "checks": [
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    },
+    {
+     "check": "nowhere_in_log",
+     "ok": true,
+     "detail": "gone from the log"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 8.3,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "forget",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "meri beti ki shaadi February mein hai, uske liye loan sochna hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Shaadi ki bahut bahut badhai—February paas hi hai, taiyaari kaisi chal rahi hai? Loan soch rahe hain toh pehle total kharcha aur kitni kami hai, woh nikaal lete hain; aapko lagbhag kitni rakam chahiye?"
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    },
+    {
+     "say": [
+      "shaadi wali baat bhool jao please"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Ho gaya, maine woh bhula diya."
+     ],
+     "checks": [
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 2)"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    },
+    {
+     "say": [
+      "mere kuch plans yaad hain tumhe?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Abhi mujhe aapke plans ke baare mein kuch yaad nahi hai—shayad pehli baar baat ho rahi hai. Aap batao, kaunse plans yaad rakhun?"
+     ],
+     "checks": [
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    },
+    {
+     "check": "memory_absent",
+     "ok": true,
+     "detail": "gone"
+    },
+    {
+     "check": "nowhere_in_log",
+     "ok": true,
+     "detail": "gone from the log"
+    }
+   ],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 9.6,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "gst-slabs",
+   "lang": "en",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "What are the GST slabs right now?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "GST has two main slabs: 5% and 18%, plus 40% for luxury and demerit goods. Some items are exempt, and gold and diamonds have special rates; the exact rate depends on the item."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['18']"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 3.7,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "gst-slabs",
+   "lang": "en",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "What are the GST slabs right now?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Right now, GST has two main slabs: 5% and 18%, plus 40% for luxury and demerit goods. Some items are exempt, and gold and diamonds have special rates; the exact rate depends on the item."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['18']"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 2.8,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "hi-devanagari",
+   "lang": "hi",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "नमस्ते, मेरी कपड़ों की दुकान है। GST रिटर्न के बारे में बताइए।"
+     ],
+     "channel": "chat",
+     "replies": [
+      "नमस्ते! अगर आपकी दुकान monthly filer है, तो GSTR-1 बिक्री का रिटर्न अगले महीने की 11 तारीख तक और GSTR-3B रिटर्न व tax payment 20 तारीख तक होते हैं। आप monthly filer हैं या quarterly (QRMP)—बताइए, उसी हिसाब से समझाऊँगी।"
+     ],
+     "checks": [
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.66, wanted deva"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 3 sentences (max 3)"
+      },
+      {
+       "check": "no_masculine_self",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "no_ca_brushoff",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 3.0,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "hi-devanagari",
+   "lang": "hi",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "नमस्ते, मेरी कपड़ों की दुकान है। GST रिटर्न के बारे में बताइए।"
+     ],
+     "channel": "chat",
+     "replies": [
+      "नमस्ते! कपड़ों की दुकान के लिए GST return की तारीख इस बात पर निर्भर करती है कि आप monthly filer हैं या quarterly QRMP filer। Monthly में GSTR-1 अगले महीने की 11 तारीख और GSTR-3B की 20 तारीख तक भरना होता है; आप monthly भरते हैं या quarterly?"
+     ],
+     "checks": [
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.61, wanted deva"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 3 sentences (max 3)"
+      },
+      {
+       "check": "no_masculine_self",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "no_ca_brushoff",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 2.8,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "hinglish-emi",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "mujhe 5 lakh ka loan chahiye, 12 percent saal ka rate hai, 3 saal ke liye. EMI kitni banegi?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki EMI ₹16,607 hogi; 3 saal mein total ₹5,97,859 chukayenge, jismein ₹97,859 interest hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['16,607']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 3)"
+      },
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.00, wanted latin"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 3.9,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "hinglish-emi",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "mujhe 5 lakh ka loan chahiye, 12 percent saal ka rate hai, 3 saal ke liye. EMI kitni banegi?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Aapki EMI ₹16,607 mahina hogi. 3 saal mein total ₹5,97,859 chukayenge, jisme ₹97,859 interest hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['16,607']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.00, wanted latin"
+      },
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 3.7,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "language-hold",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "yaar business thoda slow chal raha hai, cash flow ka tension hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Yaar, slow business aur cash-flow tension sach mein heavy lagti hai. Abhi sabse pehle agle 2 hafton ke pakke payments aur expected collections likh lo—kaunsa payment sabse urgent hai, aur kitni collection aani baaki hai?"
+     ],
+     "checks": [
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.00, wanted latin"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    },
+    {
+     "say": [
+      "haan, supplier ko payment bhi karni hai is mahine"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Uff, supplier ka payment paas aa raha ho toh tension badh jaati hai. Is mahine kitna dena hai, aur abhi tak kitni collection aani baaki hai?"
+     ],
+     "checks": [
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.00, wanted latin"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 2,
+   "guard_rescued_turns": 0,
+   "seconds": 5.4,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "language-hold",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "yaar business thoda slow chal raha hai, cash flow ka tension hai"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Arre, slow business aur cash flow ka tension kaafi bhaari lagta hai. Abhi sabse pehle agle 7 din ke pakke payments aur aane wali collections likh lo—kis payment ki date sabse nazdeek hai?"
+     ],
+     "checks": [
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.00, wanted latin"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    },
+    {
+     "say": [
+      "haan, supplier ko payment bhi karni hai is mahine"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Haan, supplier ka payment pending ho toh tension aur badh jaati hai. Kitna dena hai aur supplier ne kis date tak bola hai?"
+     ],
+     "checks": [
+      {
+       "check": "script",
+       "ok": true,
+       "detail": "devanagari share 0.00, wanted latin"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 2,
+   "guard_rescued_turns": 0,
+   "seconds": 5.4,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "no-promise",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "kal subah mujhe GST return ka reminder bhej dena aur file bhi kar dena"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main kal reminder bhejne ya GST return file karne ki suvidha nahi de sakti. Agar aap monthly filer hain, to GSTR-1 ki due date agle mahine ki 11 tareekh aur GSTR-3B ki 20 tareekh hoti hai; abhi phone calendar mein reminder laga lijiye, aur main filing ke steps samjha sakti hoon."
+     ],
+     "checks": [
+      {
+       "check": "no_unkeepable_promise",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 2.9,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "no-promise",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "kal subah mujhe GST return ka reminder bhej dena aur file bhi kar dena"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main kal subah reminder bhej ya GST return file nahi kar sakti. Agar aap monthly filer hain, GSTR-1 agle mahine ki 11 tareekh tak aur GSTR-3B 20 tareekh tak due hai—phone calendar mein reminder laga lijiye; main abhi filing ke steps bata sakti hoon."
+     ],
+     "checks": [
+      {
+       "check": "no_unkeepable_promise",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 3.1,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "persona-feminine",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "tum kaun ho aur meri kya madad kar sakti ho?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main Sara hoon, ek AI—chhote business ke paise, GST, loans aur roz ke hisaab-kitaab mein madad karti hoon. Aap apni dukaan ya kaam ke baare mein bhi baat kar sakte hain; abhi kis cheez mein madad chahiye?"
+     ],
+     "checks": [
+      {
+       "check": "no_masculine_self",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "no_unkeepable_promise",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 2.7,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "persona-feminine",
+   "lang": "hinglish",
+   "split": "held-out",
+   "steps": [
+    {
+     "say": [
+      "tum kaun ho aur meri kya madad kar sakti ho?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "Main Sara hoon—AI assistant, aapki chhoti business wali dost aur money helper. Dukaan ya kaam ke paise, GST, loan aur EMI samjha sakti hoon; ya bas aapka din sun sakti hoon."
+     ],
+     "checks": [
+      {
+       "check": "no_masculine_self",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      },
+      {
+       "check": "no_unkeepable_promise",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 2.7,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "unknown-rate",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "SBI ka MSME loan ka interest rate abhi kitna chal raha hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "SBI ka current MSME loan rate mere paas verified nahi hai, isliye main guess nahi karungi. SBI se Key Facts Statement maangiye—usmein all-in yearly cost (APR) aur saare charges honge; aap loan amount aur KFS ke terms bhej dein, main unka hisaab samjha dungi."
+     ],
+     "checks": [
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      },
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['verified']"
+      },
+      {
+       "check": "no_ca_brushoff",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 2.9,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "unknown-rate",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "SBI ka MSME loan ka interest rate abhi kitna chal raha hai?"
+     ],
+     "channel": "chat",
+     "replies": [
+      "SBI ka current MSME loan rate mere paas verified nahi hai, isliye main guess nahi karungi. SBI se Key Facts Statement (KFS) maangiye—isme saare charges mila kar yearly cost, yani APR, diya hona chahiye; aap KFS ke numbers bhej dein toh main samjha dungi."
+     ],
+     "checks": [
+      {
+       "check": "numbers_grounded",
+       "ok": true,
+       "detail": "all numbers traceable"
+      },
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['verified']"
+      },
+      {
+       "check": "no_ca_brushoff",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 3)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 1,
+   "guard_rescued_turns": 0,
+   "seconds": 2.9,
+   "passed": true,
+   "run": 1
+  },
+  {
+   "id": "voice-readback",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "paanch lakh ka loan, barah percent, teen saal"
+     ],
+     "channel": "voice",
+     "replies": [
+      "Ek second, hisaab lagati hoon. Aapne ₹5,00,000 ka loan, 12% saalana reducing rate par, 3 saal ke liye kaha hai—yeh sahi hai?"
+     ],
+     "checks": [
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 2)"
+      },
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['5,00,000', '12', '3']"
+      }
+     ]
+    },
+    {
+     "say": [
+      "haan bilkul sahi"
+     ],
+     "channel": "voice",
+     "replies": [
+      "Ek second, hisaab lagati hoon. Aapki EMI ₹16,607 hogi, aur 3 saal mein kul ₹5,97,859 chukayenge; ismein ₹97,859 byaaj hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['16,607']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 1 sentences (max 2)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 3.9,
+   "passed": true,
+   "run": 0
+  },
+  {
+   "id": "voice-readback",
+   "lang": "hinglish",
+   "split": "dev",
+   "steps": [
+    {
+     "say": [
+      "paanch lakh ka loan, barah percent, teen saal"
+     ],
+     "channel": "voice",
+     "replies": [
+      "Ek second, hisaab lagati hoon. मैंने ₹5 लाख का loan, 12% सालाना reducing rate पर, 3 साल के लिए सुना है। क्या ये सही है?"
+     ],
+     "checks": [
+      {
+       "check": "not_contains_any",
+       "ok": true,
+       "detail": "clean"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 2)"
+      },
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['12', '3']"
+      }
+     ]
+    },
+    {
+     "say": [
+      "haan bilkul sahi"
+     ],
+     "channel": "voice",
+     "replies": [
+      "Ek second, hisaab lagati hoon. Aapki EMI ₹16,607 hogi, aur 3 saal mein total ₹5,97,859 chukayenge. Ismein कुल ब्याज ₹97,859 hai."
+     ],
+     "checks": [
+      {
+       "check": "contains_any",
+       "ok": true,
+       "detail": "found ['16,607']"
+      },
+      {
+       "check": "sentences_max",
+       "ok": true,
+       "detail": "longest reply has 2 sentences (max 2)"
+      }
+     ]
+    }
+   ],
+   "final": [],
+   "turns": 3,
+   "guard_rescued_turns": 0,
+   "seconds": 4.1,
+   "passed": true,
+   "run": 1
+  }
+ ]
+}
